@@ -1,0 +1,37 @@
+{
+  "list": "r-sig-jobs",
+  "description": "",
+  "month": "2026-12",
+  "messages": [
+    {
+      "id": "msg-51e597626ca5",
+      "message_id": "<CDBFF1EA-58A7-4426-95D8-DEBA84758B5E@ucsc.edu>",
+      "from_name": "Elliott L Hazen",
+      "from_email_hash": "73db478f1f9aea516fc422863ae60400e288c087ee4be7e06076609ef9d1787e",
+      "date": "2026-12-07T14:49:17Z",
+      "subject": "[R-jobs] Data scientist / reproducible coding job posting",
+      "subject_clean": "[R-jobs] Data scientist / reproducible coding job posting",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Dear colleagues,\n\nI am recruiting for a new position in the new Climate & Ecosystems Lab at the University of Victoria, Canada, beginning in summer/fall 2027:\n\nData Scientist / Software Manager <https://www.uvic.ca/science/biology/news/current/research-data-scientist-scientific-software-manager-position.php> - ecological modeling, quantitative analysis, scientific programming, and reproducible research workflows.\n\nOur research will focus on climate-ecosystem interactions, marine predator ecology, animal movement, and conservation, with particular opportunities in the Northeast Pacific and Arctic.\n\nThis position offers exciting opportunities to help shape a new, collaborative research group.\n\nTo apply: Send a cover letter, CV, and names of three references to ehazen at uvic.ca <mailto:ehazen at uvic.ca>.\n\nApplication review will begin around January 31st, 2027 but will operate on a rolling deadline until filled.\n\nPlease share with interested colleagues and prospective applicants.\n\nSincerely,\n\nElliott\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Dear colleagues,\n\nI am recruiting for a new position in the new Climate & Ecosystems Lab at the University of Victoria, Canada, beginning in summer/fall 2027:\n\nData Scientist / Software Manager <https",
+      "thread_id": "thread-51e597626ca5",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-jobs/2026q4/000442.html"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-51e597626ca5",
+      "subject": "[R-jobs] Data scientist / reproducible coding job posting",
+      "message_count": 1,
+      "participants": [
+        "Elliott L Hazen"
+      ],
+      "started": "2026-12-07T14:49:17Z",
+      "last_reply": "2026-12-07T14:49:17Z",
+      "root_message_id": "msg-51e597626ca5"
+    }
+  ]
+}

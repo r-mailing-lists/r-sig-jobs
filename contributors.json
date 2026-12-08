@@ -2200,6 +2200,17 @@
     }
   },
   {
+    "name": "Elliott L Hazen",
+    "slug": "elliott-l-hazen",
+    "emailHash": "73db478f1f9aea516fc422863ae60400e288c087ee4be7e06076609ef9d1787e",
+    "messageCount": 1,
+    "firstDate": "2026-12-07T14:49:17Z",
+    "lastDate": "2026-12-07T14:49:17Z",
+    "yearlyActivity": {
+      "2026": 1
+    }
+  },
+  {
     "name": "David Carruthers",
     "slug": "david-carruthers",
     "emailHash": "740e5c73f3ad695a0bcecfe999c2be6be223618e291031081b939b3ea7462413",
